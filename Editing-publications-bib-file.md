@@ -1,6 +1,6 @@
-First, make sure you are in the Autonomy and Verification Laboratory organisation (you have to be invited and have accepted the invite).
+First, make sure you are in the Autonomy and Verification Group organisation (you have to be invited and have accepted the invite).
 
-1. Then, navigate to [this link](https://github.com/autonomy-and-verification-uol/autonomy-and-verification-uol.github.io/blob/master/pubs.bib) and click on the **pencil** (if the image is too small, right click on it and select "Open image in a new tab"):
+1. Then, navigate to [this link](https://github.com/autonomy-and-verification/autonomy-and-verification.github.io/blob/master/pubs.bib) and click on the **pencil** (if the image is too small, right click on it and select "Open image in a new tab"):
 ![](https://autonomy-and-verification-uol.github.io/images/wiki/step1.png)
 
 2. Add the new entry as normal. Add the project(s) associated with the publication in bibtex **note** field, enclosed by square brackets. Please reference each project as such:   
