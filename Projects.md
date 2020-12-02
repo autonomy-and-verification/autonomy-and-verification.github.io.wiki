@@ -1,6 +1,6 @@
 This page is about adding/managing the projects section of the website.
 
-Each project is represented by a markdown file in the `_projects` folder. Each project has an item on the [projects](https://autonomy-and-verification-uol.github.io/projects) page.
+Each project is represented by a markdown file in the `_projects` folder. Each project has an item on the [projects](https://autonomy-and-verification.github.io/projects) page.
 
 At the moment, if you want a project to have its own page as well, you need to add a separate markdown file to the `projects` folder.
 
@@ -42,10 +42,10 @@ title: "page title"
 The `project` layout will add a link back to the projects list at the top of the project page.
 The `title` will be displayed at the top of the page.
 
-Add the text describing the project to the body of this file. Then push the new file to the master branch. Try looking at the existing project page in the `projects` folder for an example. Then push the new file to the master branch.
+Add the text describing the project to the body of this file. Try looking at the existing project page in the `projects` folder for an example. Then push the new file to the master branch.
 
 
 ## When a Project Ends
 
-When a project has ended, simply move its description file from `_projects` to `_projects-previous`. This will move the project's description from "Current Projects" to "Previous Projects" on the [projects](https://autonomy-and-verification-uol.github.io/projects) page.
+When a project has ended, simply move its description file from `_projects` to `_projects-previous`. This will move the project's description from "Current Projects" to "Previous Projects" on the [projects](https://autonomy-and-verification.github.io/projects) page.
 Then push the change to the master branch.
