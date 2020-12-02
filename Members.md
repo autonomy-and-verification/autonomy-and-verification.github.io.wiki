@@ -1,6 +1,6 @@
 This page is about adding/managing the members section of the website.
 
-Each member is represented by a record in the `_data/members.yml` file. This information is used to populate the [members](https://autonomy-and-verification-uol.github.io/members) page.
+Each member is represented by a record in the `_data/members.yml` file. This information is used to populate the [members](https://autonomy-and-verification.github.io/members) page.
 
 The `members.yml` file contains three lists: `CurrentMembers`, `AffiliatedMembers`, and `PreviousMembers`.
 
