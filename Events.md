@@ -4,13 +4,13 @@ Each event is represented by a markdown file in the `_events` folder. Each event
 
 You can also make an _event series_ if you want a landing page for a series of events -- like a workshop or a set of talks. This just provides a little bit more structure for your pages.
 
-The [events](https://autonomy-and-verification-uol.github.io/events) page lists the upcoming and past events (and event series) in date order. Events that have passed will move from the 'Upcoming' list to the 'Past' list: after the event date has passed, and *when the events page is recompiled* by Jekyll. Recompilation can be triggered by editing `events.md` and committing the change to the master branch. 
+The [events](https://autonomy-and-verification.github.io/events) page lists the upcoming and past events (and event series) in date order. Events that have passed will move from the 'Upcoming' list to the 'Past' list: after the event date has passed, and *when the events page is recompiled* by Jekyll. Recompilation can be triggered by editing `events.md` and committing the change to the master branch. 
 
 ## Adding an Internal Event
 
 _This adds an event to the events list and generates a page for the event._
 
-To add a new page to the events section of the website, you need to make a new markdown file in the `_events` folder. This will generate an event page and a link on the events list. The address of the event page will be `autonomy-and-verification-uol.github.io/events/` followed by the file's name.
+To add a new page to the events section of the website, you need to make a new markdown file in the `_events` folder. This will generate an event page and a link on the events list. The address of the event page will be `autonomy-and-verification.github.io/events/` followed by the file's name.
 
 The markdown file should have the following header:
 
@@ -24,7 +24,7 @@ date : yyyy-mm-dd
 
 The the `event` layout adds the "Back to Events" link to the top of the event page.
 The `"page title"` will be displayed at the top of the page.
-The date will be displayed on the [events](https://autonomy-and-verification-uol.github.io/events) page and used to determine if the event appears in the 'Upcoming' or 'Past' list.
+The date will be displayed on the [events](https://autonomy-and-verification.github.io/events) page and used to determine if the event appears in the 'Upcoming' or 'Past' list.
 
 The body of the markdown file should contain the text you want on the page. So this should describe the event. Take a look at some of the existing event files for examples.
 
@@ -47,14 +47,14 @@ externalURL: "your link"
 
 The the `event` layout adds the "Back to Events" link to the top of the event page.
 The `"page title"` will be displayed at the top of the page.
-The date will be displayed on the [events](https://autonomy-and-verification-uol.github.io/events) page and used to determine if the event appears in the 'Upcoming@ or 'Past' list.
+The date will be displayed on the [events](https://autonomy-and-verification.github.io/events) page and used to determine if the event appears in the 'Upcoming' or 'Past' list.
 The `externalURL` is the url of the external page of your event. 
 
 ## Adding an Event Series
 
 _This adds a page and an item in the events list, similar to an Internal Event, but is for providing a landing page for a collection of events._
 
-To add a page that collects several events, maybe pages for the same workshop or set of talks, make a new markdown file in the `_events` folder. This generates a new page, so the name of the new page will be `autonomy-and-verification-uol.github.io/events/` followed by the file's name. The event series are listed separately on the events page. 
+To add a page that collects several events, maybe pages for the same workshop or set of talks, make a new markdown file in the `_events` folder. This generates a new page, so the name of the new page will be `autonomy-and-verification.github.io/events/` followed by the file's name. The event series are listed separately on the events page. 
 
 The file should have the following in its header:
 ---
