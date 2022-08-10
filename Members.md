@@ -41,4 +41,4 @@ When a member leaves the lab, move the record containing their data to the `Prev
 
 **Affiliated members:** must be in the JISCMail mailing list for the network.
 
-**Past members:** anyone that doesn't fit in the above.
+**Past members:** any past member that doesn't fit in the above.
