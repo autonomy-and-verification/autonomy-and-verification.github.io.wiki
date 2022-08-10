@@ -14,7 +14,7 @@ A member's record will look like:
 
 The `-` indicates that it is an element in the relevant list (of either Current, Affiliated, or Previous Members). The `website` and `orcid` fields are optional.
 
-## Adding a new Lab Member
+## Adding a new Network Member
 
 To add a new member to the members page, you need to add their details to the `_data/members.yml` file.
 
@@ -34,3 +34,11 @@ If the member belongs to an institute already in the list, then simply add their
 ## When a Member Leaves
 
 When a member leaves the lab, move the record containing their data to the `PreviousMembers` list. Again, `website` and `orcid` are optional fields.
+
+## Policy
+
+**Current members:** must be in the [A&V network talk schedule](https://github.com/autonomy-and-verification/autonomy-and-verification.github.io/wiki/A&V-Network-Talk-Schedule).
+
+**Affiliated members:** must be in the JISCMail mailing list for the network.
+
+**Past members:** anyone that doesn't fit in the above.
