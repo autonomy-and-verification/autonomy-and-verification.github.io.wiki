@@ -1,20 +1,20 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
-Clare Dixon
-Michael Fisher
-Angelo Ferrando
-Rafael Cardoso
-Matt Luckcuck
-Louise Dennis
-Hazel Taylor
-Peter Stringer
-Georgios Kourtis
-Emily Collins
-Yifan Xu
-Maryam Ghaffari Saadat
-Fatma Faruq
-Ramon Pereira
-Samuele Vinanzi
-Marie Farrell
-Joe Collenette
-Youcheng Sun
+1. Clare Dixon
+2. Michael Fisher
+3. Angelo Ferrando
+4. Rafael Cardoso
+5. Matt Luckcuck
+6. Louise Dennis
+7. Hazel Taylor
+8. Peter Stringer
+9. Georgios Kourtis
+10. Emily Collins
+11. Yifan Xu
+12. Maryam Ghaffari Saadat
+13. Fatma Faruq
+14. Ramon Pereira
+15. Samuele Vinanzi
+16. Marie Farrell
+17. Joe Collenette
+18. Youcheng Sun
