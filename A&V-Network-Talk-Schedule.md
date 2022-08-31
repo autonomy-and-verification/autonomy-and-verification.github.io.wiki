@@ -19,3 +19,4 @@ This is the order in which people will currently be approached to give talks to 
 17. Joe Collenette
 18. Youcheng Sun
 19. Matt Webster
+20. Simon Kolker
