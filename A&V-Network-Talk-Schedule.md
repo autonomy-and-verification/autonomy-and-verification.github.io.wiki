@@ -1,9 +1,7 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
-1. Clare Dixon
 1. Rafael Cardoso
 1. Matt Luckcuck
-1. Louise Dennis
 1. Hazel Taylor
 1. Peter Stringer
 1. Georgios Kourtis
@@ -21,3 +19,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Leandro Buss Becker
 1. Angelo Ferrando
 1. Michael Fisher
+1. Clare Dixon
+1. Louise Dennis
