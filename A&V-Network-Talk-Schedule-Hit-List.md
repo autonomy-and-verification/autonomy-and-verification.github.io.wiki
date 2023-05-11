@@ -1,6 +1,5 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
-1. Matt Luckcuck
 1. Peter Stringer
 1. Georgios Kourtis
 1. Emily Collins
@@ -23,3 +22,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Mengwei Xu
 1. Rafael Cardoso
 1. Hazel Taylor
+1. Matt Luckcuck
+1. Chris Anderson
