@@ -24,3 +24,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Matt Luckcuck
 1. Chris Anderson
 1. Peter Stringer
+1. Iago Sylvestre
