@@ -2,7 +2,6 @@ This is the order in which people will currently be approached to give talks to 
 
 1. Georgios Kourtis
 1. Emily Collins
-1. Yifan Xu
 1. Maryam Ghaffari Saadat
 1. Fatma Faruq
 1. Ramon Pereira
@@ -25,3 +24,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Chris Anderson
 1. Peter Stringer
 1. Iago Silvestre
+1. Yifan Xu
