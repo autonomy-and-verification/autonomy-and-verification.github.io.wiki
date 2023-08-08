@@ -6,7 +6,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Samuele Vinanzi
 1. Marie Farrell
 1. Joe Collenette
-1. Youcheng Sun
 1. Matt Webster
 1. Simon Kolker
 1. Leandro Buss Becker
@@ -23,4 +22,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Iago Silvestre
 1. Yifan Xu
 1. Maryam Ghaffari Saadat
-1. Diana Hernandez
+1. Diana Benjumea Hernandez
+1. Youcheng Sun
