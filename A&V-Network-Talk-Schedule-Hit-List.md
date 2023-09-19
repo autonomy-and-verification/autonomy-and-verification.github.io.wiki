@@ -4,7 +4,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Emily Collins
 1. Ramon Pereira
 1. Samuele Vinanzi
-1. Marie Farrell
 1. Joe Collenette
 1. Matt Webster
 1. Simon Kolker
@@ -25,3 +24,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Diana Benjumea Hernandez
 1. Youcheng Sun
 1. Marija Slavkovik
+1. Marie Farrell
