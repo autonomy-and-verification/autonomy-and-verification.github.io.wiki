@@ -1,6 +1,5 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
-1. Georgios Kourtis
 1. Emily Collins
 1. Ramon Pereira
 1. Samuele Vinanzi
@@ -25,3 +24,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Youcheng Sun
 1. Marija Slavkovik
 1. Marie Farrell
+1. Georgios Kourtis
+1. Juel Hussein
