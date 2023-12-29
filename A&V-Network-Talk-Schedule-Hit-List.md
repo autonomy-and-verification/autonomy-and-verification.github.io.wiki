@@ -1,8 +1,6 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
-1. Emily Collins
 1. Ramon Pereira
-1. Samuele Vinanzi
 1. Joe Collenette
 1. Matt Webster
 1. Simon Kolker
@@ -26,3 +24,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Marie Farrell
 1. Georgios Kourtis
 1. Juel Hussein
+1. Conor Reynolds
+1. Emily Collins
