@@ -1,8 +1,6 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
 1. Ramon Pereira
-1. Joe Collenette
-1. Matt Webster
 1. Simon Kolker
 1. Leandro Buss Becker
 1. Angelo Ferrando
@@ -14,7 +12,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Rafael Cardoso
 1. Hazel Taylor
 1. Matt Luckcuck
-1. Peter Stringer
 1. Iago Silvestre
 1. Yifan Xu
 1. Maryam Ghaffari Saadat
@@ -26,3 +23,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Juel Hussein
 1. Conor Reynolds
 1. Emily Collins
+1. Joe Collenette
+1. Dhaminda Abeywickrama 
