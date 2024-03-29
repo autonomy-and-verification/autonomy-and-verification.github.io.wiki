@@ -1,6 +1,5 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
-1. Simon Kolker
 1. Leandro Buss Becker
 1. Angelo Ferrando
 1. Michael Fisher
@@ -26,3 +25,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Dhaminda Abeywickrama 
 1. Ramon Pereira
 1. Alison Bifolco
+1. Simon Kolker
