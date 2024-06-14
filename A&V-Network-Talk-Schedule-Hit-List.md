@@ -26,3 +26,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Simon Kolker
 1. Leandro Buss Becker
 1. Louise Dennis
+1. Sky Tse
