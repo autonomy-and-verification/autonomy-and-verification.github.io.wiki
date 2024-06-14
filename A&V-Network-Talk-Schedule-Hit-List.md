@@ -4,7 +4,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Michael Fisher
 1. Clare Dixon
 1. Sen Zheng
-1. Louise Dennis
 1. Mengwei Xu
 1. Rafael Cardoso
 1. Hazel Taylor
@@ -26,3 +25,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Alison Bifolco
 1. Simon Kolker
 1. Leandro Buss Becker
+1. Louise Dennis
