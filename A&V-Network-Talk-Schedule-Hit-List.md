@@ -1,6 +1,5 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
-1. Angelo Ferrando
 1. Michael Fisher
 1. Clare Dixon
 1. Mengwei Xu
@@ -27,3 +26,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Sky Tse
 1. Sen Zheng
 1. Rafael Cardoso
+1. Angelo Ferrando
