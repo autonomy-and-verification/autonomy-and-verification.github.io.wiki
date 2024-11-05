@@ -1,7 +1,6 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
 1. Michael Fisher
-1. Clare Dixon
 1. Mengwei Xu
 1. Hazel Taylor
 1. Matt Luckcuck
@@ -19,7 +18,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Joe Collenette
 1. Dhaminda Abeywickrama 
 1. Ramon Pereira
-1. Alison Bifolco
 1. Simon Kolker
 1. Leandro Buss Becker
 1. Louise Dennis
@@ -28,3 +26,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Rafael Cardoso
 1. Angelo Ferrando
 1. Ben Andrew
+1. Clare Dixon
