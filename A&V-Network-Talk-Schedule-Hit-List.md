@@ -28,3 +28,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Ray Limarga
 1. Diana Benjumea Hernandez
 1. Matt Luckcuck
+1. Yasmeen Rafiq
