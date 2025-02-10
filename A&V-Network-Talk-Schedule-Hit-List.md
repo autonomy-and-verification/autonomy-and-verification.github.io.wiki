@@ -3,7 +3,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Michael Fisher
 1. Mengwei Xu
 1. Hazel Taylor
-1. Iago Silvestre
 1. Yifan Xu
 1. Maryam Ghaffari Saadat
 1. Youcheng Sun
@@ -28,4 +27,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Ray Limarga
 1. Diana Benjumea Hernandez
 1. Matt Luckcuck
+1. Iago Silvestre
 1. Yasmeen Rafiq
