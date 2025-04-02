@@ -29,3 +29,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Yasmeen Rafiq
 1. Mengwei Xu
 1. Michael Fisher
+1. Yasmeen Rafiq
