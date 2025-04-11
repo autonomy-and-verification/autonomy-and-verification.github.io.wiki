@@ -11,7 +11,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Emily Collins
 1. Joe Collenette
 1. Dhaminda Abeywickrama 
-1. Ramon Pereira
 1. Simon Kolker
 1. Leandro Buss Becker
 1. Louise Dennis
