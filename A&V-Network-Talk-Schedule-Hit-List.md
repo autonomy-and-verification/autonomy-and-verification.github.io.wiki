@@ -1,6 +1,5 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
-1. Hazel Taylor
 1. Yifan Xu
 1. Youcheng Sun
 1. Marija Slavkovik
@@ -10,7 +9,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Conor Reynolds
 1. Emily Collins
 1. Joe Collenette
-1. Dhaminda Abeywickrama 
 1. Simon Kolker
 1. Leandro Buss Becker
 1. Louise Dennis
@@ -27,3 +25,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Yasmeen Rafiq
 1. Mengwei Xu
 1. Michael Fisher
+1. Dhaminda Abeywickrama 
+1. Hazel Taylor
