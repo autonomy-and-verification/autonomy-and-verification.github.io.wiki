@@ -1,6 +1,5 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
-1. Yifan Xu
 1. Marija Slavkovik
 1. Marie Farrell
 1. Juel Hussein
@@ -24,3 +23,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Dhaminda Abeywickrama 
 1. Hazel Taylor
 1. Mehran Hosseini
+1. Yifan Xu
+1. Long Le
