@@ -4,7 +4,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Marie Farrell
 1. Juel Hussein
 1. Emily Collins
-1. Simon Kolker
 1. Leandro Buss Becker
 1. Louise Dennis
 1. Sky Tse
@@ -25,3 +24,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Mehran Hosseini
 1. Yifan Xu
 1. Long Le
+1. Simon Kolker
