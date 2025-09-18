@@ -1,6 +1,5 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
-1. Marie Farrell
 1. Juel Hussein
 1. Emily Collins
 1. Leandro Buss Becker
@@ -25,3 +24,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Long Le
 1. Simon Kolker
 1. Marija Slavkovik
+1. Marie Farrell
+1. Weiqi Wang
