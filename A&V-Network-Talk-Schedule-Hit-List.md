@@ -26,3 +26,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Marie Farrell
 1. Weiqi Wang
 1. Juel Hussein
+1. Alessia Vlasceanu
