@@ -2,12 +2,10 @@ This is the order in which people will currently be approached to give talks to 
 
 1. Emily Collins
 1. Leandro Buss Becker
-1. Louise Dennis
 1. Sky Tse
 1. Sen Zheng
 1. Rafael Cardoso
 1. Angelo Ferrando
-1. Ben Andrew
 1. Clare Dixon
 1. Ray Limarga
 1. Diana Benjumea Hernandez
@@ -27,3 +25,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Weiqi Wang
 1. Juel Hussein
 1. Alessia Vlasceanu
+1. Louise Dennis
+1. Ben Andrew
