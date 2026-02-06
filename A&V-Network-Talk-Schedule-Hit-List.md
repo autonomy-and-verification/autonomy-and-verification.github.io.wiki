@@ -7,7 +7,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Rafael Cardoso
 1. Angelo Ferrando
 1. Clare Dixon
-1. Ray Limarga
 1. Diana Benjumea Hernandez
 1. Matt Luckcuck
 1. Iago Silvestre
@@ -30,3 +29,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Areeba Umair
 1. Yuliang Li
 1. Jordan Ellis
+1. Ray Limarga
