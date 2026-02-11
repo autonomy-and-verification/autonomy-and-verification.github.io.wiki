@@ -1,6 +1,5 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
-1. Emily Collins
 1. Leandro Buss Becker
 1. Sky Tse
 1. Sen Zheng
@@ -30,3 +29,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Yuliang Li
 1. Jordan Ellis
 1. Ray Limarga
+1. Emily Collins
