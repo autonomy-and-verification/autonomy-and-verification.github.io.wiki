@@ -30,3 +30,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Ray Limarga
 1. Emily Collins
 1. Diana Benjumea Hernandez
+1. Alireza Dehnavi
+1. Nathan Piatte
