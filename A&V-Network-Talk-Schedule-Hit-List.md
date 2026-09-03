@@ -1,7 +1,6 @@
 This is the order in which people will currently be approached to give talks to the A&V Group:
 
 1. Leandro Buss Becker
-1. Sen Zheng
 1. Rafael Cardoso
 1. Angelo Ferrando
 1. Matt Luckcuck
@@ -29,5 +28,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Diana Benjumea Hernandez
 1. Alireza Dehnavi
 1. Nathan Piatte
+1. Sen Zheng
 1. Clare Dixon
 1. Michael Fisher
