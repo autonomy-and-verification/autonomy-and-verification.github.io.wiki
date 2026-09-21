@@ -31,3 +31,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Sen Zheng
 1. Clare Dixon
 1. Michael Fisher
+1. Mahdi Etumi
