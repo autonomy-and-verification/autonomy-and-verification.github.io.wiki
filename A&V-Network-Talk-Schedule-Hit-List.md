@@ -33,3 +33,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Mahdi Etumi
 1. Dhaminda Abeywickrama 
 1. Mehrnoosh Mirmoghadam
+1. Xun Jia
