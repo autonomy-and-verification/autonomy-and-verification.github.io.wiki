@@ -7,7 +7,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Iago Silvestre
 1. Yasmeen Rafiq
 1. Mengwei Xu
-1. Dhaminda Abeywickrama 
 1. Hazel Taylor
 1. Mehran Hosseini
 1. Yifan Xu
@@ -32,3 +31,5 @@ This is the order in which people will currently be approached to give talks to 
 1. Clare Dixon
 1. Michael Fisher
 1. Mahdi Etumi
+1. Dhaminda Abeywickrama 
+1. Mehrnoosh Mirmoghadam
