@@ -21,7 +21,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Natalia Slusarz
 1. Areeba Umair
 1. Yuliang Li
-1. Jordan Ellis
 1. Ray Limarga
 1. Emily Collins
 1. Diana Benjumea Hernandez
@@ -35,3 +34,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Mehrnoosh Mirmoghadam
 1. Xun Jia
 1. Shurui Liang
+1. Jordan Ellis
