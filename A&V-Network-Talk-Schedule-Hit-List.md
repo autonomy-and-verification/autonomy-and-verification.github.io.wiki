@@ -6,7 +6,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Matt Luckcuck
 1. Iago Silvestre
 1. Mengwei Xu
-1. Hazel Taylor
 1. Mehran Hosseini
 1. Yifan Xu
 1. Long Le
