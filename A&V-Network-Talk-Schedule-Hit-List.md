@@ -4,7 +4,6 @@ This is the order in which people will currently be approached to give talks to 
 1. Rafael Cardoso
 1. Angelo Ferrando
 1. Matt Luckcuck
-1. Iago Silvestre
 1. Mengwei Xu
 1. Mehran Hosseini
 1. Yifan Xu
@@ -34,3 +33,4 @@ This is the order in which people will currently be approached to give talks to 
 1. Shurui Liang
 1. Jordan Ellis
 1. Yasmeen Rafiq
+1. Daniel Krepsky
